@@ -8,8 +8,8 @@
 		"Josiah Schatz"
 	],
 	"contact": {
-		"homepage": "",
-		"sources": ""
+		"homepage": "https://modrinth.com/project/replaymod-rotated",
+		"sources": "https://github.com/PrPunk/ReplayMod-Rotated"
 	},
 	"license": "CC BY-NC 4.0",
 	"icon": "assets/replaymod-rotated/icon.png",
