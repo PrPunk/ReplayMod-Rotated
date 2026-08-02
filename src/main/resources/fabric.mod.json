@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "replaymod-rotated",
+	"version": "${version}",
+	"name": "ReplayMod Rotated",
+	"description": "Allows spectating rotated entities in replay mod.",
+	"authors": [
+		"Josiah Schatz"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC BY-NC 4.0",
+	"icon": "assets/replaymod-rotated/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"name.jschatz4.ReplayModRotated"
+		]
+	},
+	"mixins": [
+		"replaymod-rotated.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.3",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
